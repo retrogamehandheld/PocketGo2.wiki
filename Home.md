@@ -12,5 +12,5 @@
 **External SD card** : Support up to 128GB<br>
 **Battery** : Li-polymer battery<br>
 **Charging Port** : USB-C<br>
-**OS**:
+**OS**: openDingux (Predicted). 
 
