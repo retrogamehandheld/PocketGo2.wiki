@@ -1,4 +1,7 @@
 # **BittBoy PocketGo 2**<br>
+
+[Pre-order here](https://retromimi.com/collections/handhelds/products/new-pocketgo)
+
 ![](https://cdn.shopify.com/s/files/1/0054/1225/7862/products/New-PocketGo-5_1024x1024@2x.jpg?v=1573122501)
 
 # **Specifications**<br>
