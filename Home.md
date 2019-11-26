@@ -11,7 +11,7 @@
 **Both SD cards externally accessible on bottom**<br>
 **Battery** : Li-polymer 2000 mAh  battery<br>
 **Charging Port** : USB-C<br>
-**OS**: OpenDingux
+**OS**: OpenDingux - https://github.com/retrogamehandheld/OpenDingux
 
 # **Hotkeys (predicted)**
 
