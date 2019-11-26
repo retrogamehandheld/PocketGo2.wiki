@@ -4,7 +4,7 @@ This device is manufactured by a contracting company and is sold under a number 
 * [PocketGo](https://retromimi.com/products/new-pocketgo?aff=95) (Drop-ships from China)
 
 **Official Wolsen (Manufacturer) Store**
-* [PlayGo](https://www.aliexpress.com/item/4000402526977.html)
+* [PlayGo](https://www.aliexpress.com/item/4000402526977.html) (Drop-ships from China)
 
 **3rd party retailers.**
 * TBA
