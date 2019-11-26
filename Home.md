@@ -1,7 +1,5 @@
 # **BittBoy PocketGo 2**<br>
 
-[Pre-order here](https://retromimi.com/collections/handhelds/products/new-pocketgo)
-
 ![](https://cdn.shopify.com/s/files/1/0054/1225/7862/products/New-PocketGo-5_1024x1024@2x.jpg?v=1573122501)
 
 # **Specifications**<br>
@@ -11,7 +9,18 @@
 **"Internal" SD card 1** : 16GB<br>
 **"External" SD card 2** : Support up to 128GB<br>
 **Both SD cards externally accessible on bottom**<br>
-**Battery** : Li-polymer battery<br>
+**Battery** : Li-polymer 2000 mAh  battery<br>
 **Charging Port** : USB-C<br>
 **OS**: OpenDingux
 
+# **Hotkeys (predicted)**
+
+|Function|Shortcut|
+|----|----|
+|Sharpness adjustment | power + Up / Down|
+|Force joystick mode | power + B|
+|Brightness adjustment | power volume touch|
+|Change hardware scaling | power + A|
+|Take screenshot | power + X|
+|Force return to gmenu2x/reload gmenu2x | power + Select|
+|Reset | power + Start ( or reset button)|
