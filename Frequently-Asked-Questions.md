@@ -1,0 +1,25 @@
+**How do I report issues?**<br>
+Hardware issues would be the responsibility of the manufacturer, and should be reported via whatever channel you purchased your device, though the Discord channels are always available to ask for advice.  Software for the OpenDingux operating systemn and its applications are supported by dozens of individual developers working in a volunteer capacity, each with their own development resources, websites, and GitHubs, but the Retro Game Handhelds Discord has set up a central issue-reporting Github for convenience's sake: https://github.com/retrogamehandheld/RG-350/issues (currently being used for general OpenDingux issues)
+
+**My SD card doesnt work!**<br>
+Most MicroSD cards are formatted as exFAT by default, but OpenDingux on this device only supports the FAT32 and EXT file systems. A Windows utility for formatting an SD card as FAT32 can be found here: http://www.ridgecrop.demon.co.uk/guiformat.htm
+
+**Can I install IPKs on my device?**<br>
+No. An IPK is a package format used by the RetroFW operating system, which is used on other devices such as the LDK and RG-300. The OpenDingux operating system doesn't know what to do with IPK files, and instead uses the OPK package format for software. 
+
+**I plugged my device into my PC and nothing happened?**<br>
+This device doesn't use Mass Storage mode when connected to a PC. There's a method to connect over USB but the simplest method for transferring files is to just use a MicroSD card.
+
+**I heard you can do some cool stuff connected to the PC though!**<br>
+Then head on over to [this Wiki page](https://github.com/retrogamehandheld/RG-350/wiki/Connecting-to-your-PC) and follow the instructions listed. This was written for the RG-350 but also applies to other OpenDingux devices. 
+
+**How do I install these OPK files?**<br>
+OpenDingux has a package "management" system that's both simple and complex. All "installed" OPKs are stored in /media/data/apps on the device. To install an OPK, simply move it to this folder. To uninstall, delete it or move it out of this folder (I'd suggest moving it somewhere else in case you want to reinstall it again later). Unfortunately there's no way at this time to select an OPK file and have it automatically moved to the apps folder, but it's easy enough to copy off of the SD card to /media/data/apps.  
+
+**How do I manually install software?**<br>
+There are several software packages that already work and were never packeged as OPK files. However, installing them, while not as simple as installing an OPK file, isn't TOO difficult.<br>
+1. Copy the folder containing your installation to /media/data/local/share (SFTP is suggested for this procedure, see the [Connecting to your PC](https://github.com/retrogamehandheld/RG-350/wiki/Connecting-to-your-PC) Wiki page) 
+2. Go into the folder using your SFTP (or SSH) client and set the file to be executable by anyone (usually by adjusting properties, permissions, or the "chmod" command).
+3. On the device, go to the tab where you want to add your new app, hit "Select" and choose "Add link to application."
+4. Browse to your new folder and select your new executable (it won't appear here until you've marked it executable as in Step 2). 
+5. There is no 5. You're done! 
