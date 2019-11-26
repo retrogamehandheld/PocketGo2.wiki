@@ -8,10 +8,10 @@
 **Screen** : 3.5 Inch IPS screen 320 x 240<br>
 **CPU** : JZ4770 1.0 GHz MIPS<br>
 **RAM** : 512M DDR2<br>
-**"Internal" SD card 1** : 32GB<br>
+**"Internal" SD card 1** : 16GB<br>
 **"External" SD card 2** : Support up to 128GB<br>
 **Both SD cards externally accessible on bottom**<br>
 **Battery** : Li-polymer battery<br>
 **Charging Port** : USB-C<br>
-**OS**: openDingux (Predicted). 
+**OS**: OpenDingux
 
