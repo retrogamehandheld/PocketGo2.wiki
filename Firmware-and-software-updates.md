@@ -1,10 +1,10 @@
 # Note: This is a placeholder based on the RG-350 update process, and needs to be verified still. Links have been removed. 
 
-There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
+There are two methods for installing custom firmware, the flash method and the OPK method. Either is easily workable given that the firmware SD card (left slot) is accessible without opening the device. 
 
-The latest OPK release is 1.5.1  dated 10-27-2019. 
+There is no OPK firmware update at this time. 
 
-## OD Update (1.5.1) 10-27-2019-2  (STABLE RELEASE)
+## OD Update (None)
 [Download Here]
 
 # Installation
@@ -13,20 +13,21 @@ The latest OPK release is 1.5.1  dated 10-27-2019.
 3. Use the "Start" button to select "Ok" as needed to proceed with the update.
 4. System will reboot. After this point the updater OPK can be deleted. 
 
-The latest flash-firmware release (installed by opening the device up) is 1.5.
+The latest flash-firmware release (installed to the left SD card) is 1.0
 
-## OD v1.5_BASE 10-23-2019 Firmware (STABLE RELEASE)
-### [Download Here]
+## v1.0_BASE 12-10-2019 Firmware (STABLE RELEASE)
+### [Download Here](https://rs97.bitgala.xyz/Pocketgo%202/firmware/PocketGo2_v1.0_2019-12-10.img.7z?fbclid=IwAR0bzORewif-3adARxu6vN2ay5CyzfetgyM9qAqhwIs-Z3b7JBeNWAx4qS0)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
 
-1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
+1. Remove the card from the left sd card slot (save it as a backup)
+2. Make sure you completely wipe your new SD card including all the partitions 
 2. Flash using Balena Etcher
-3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+3. Then finally extend the ext4 partition with diskgenius and your be good to go (some other partitions tools have had issues extending these partitions).
 
 ### See Changelogs below:
-
+[Open 1.0 Changelog](https://rs97.bitgala.xyz/Pocketgo%202/firmware/changelog%20v1.0.txt)
 
 ## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
 * apps= aplications copy to /media/data/apps
