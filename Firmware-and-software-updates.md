@@ -4,7 +4,7 @@ There are two methods for installing custom firmware, the flash method and the O
 
 There is no OPK firmware update at this time. 
 
-## OD Update (None)
+## OPK Update (None)
 [Download Here]
 
 # Installation
