@@ -1,4 +1,4 @@
-**Where can I find (software)?<br>
+**Where can I find (software)?**<br>
 Start here: https://github.com/retrogamehandheld/OpenDingux
 
 
