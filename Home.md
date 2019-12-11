@@ -1,4 +1,4 @@
-#### Note: This Wiki is specific to the RG-350 hardware. For general OpenDingux related things, please visit https://github.com/retrogamehandheld/OpenDingux
+#### Note: This Wiki is specific to the RG-350 hardware. For general OpenDingux related things, including software, please visit https://github.com/retrogamehandheld/OpenDingux
 # **BittBoy PocketGo 2**<br>
 
 ![](https://cdn.shopify.com/s/files/1/0054/1225/7862/products/New-PocketGo-5_1024x1024@2x.jpg?v=1573122501)
