@@ -14,7 +14,7 @@
 **Charging Port** : USB-C<br>
 **OS**: [OpenDingux](https://github.com/retrogamehandheld/OpenDingux/wiki)
 
-# **Hotkeys**
+# **Hotkeys (configured but not implemented)**
 
 |Function|Shortcut|
 |----|----|
