@@ -14,14 +14,13 @@
 **Charging Port** : USB-C<br>
 **OS**: [OpenDingux](https://github.com/retrogamehandheld/OpenDingux/wiki)
 
-# **Hotkeys (predicted)**
+# **Hotkeys**
 
 |Function|Shortcut|
 |----|----|
-|Sharpness adjustment | power + Up / Down|
 |Force joystick mode | power + B|
-|Brightness adjustment | power volume touch|
+|Brightness adjustment | power + Right / Left|
 |Change hardware scaling | power + A|
-|Take screenshot | power + X|
-|Force return to gmenu2x/reload gmenu2x | power + Select|
-|Reset | power + Start ( or reset button)|
+|Take screenshot | power + Y|
+|Force return to menu | power + Select|
+|Reset | power + Start + select|
