@@ -16,14 +16,14 @@ There is no OPK firmware update at this time.
 The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.
 
 ## Factory Default (STABLE RELEASE)
-### [Download Here]
+### [Download Here] (https://drive.google.com/open?id=1V0XxP1MUasGW9okpreDFoRUpyAgDcVw-)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
 
 1. Remove the card from the left sd card slot (save it as a backup)
 2. Make sure you completely wipe your new SD card including all the partitions 
-2. Flash using Balena Etcher
+2. Flash using Balena Etcher (16 GB minimum card required)
 3. Then finally extend the ext4 partition with diskgenius and your be good to go (some other partitions tools have had issues extending these partitions).
 
 ## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
