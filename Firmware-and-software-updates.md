@@ -13,10 +13,10 @@ There is no OPK firmware update at this time.
 3. Use the "Start" button to select "Ok" as needed to proceed with the update.
 4. System will reboot. After this point the updater OPK can be deleted. 
 
-The latest flash-firmware release (installed to the left SD card) is 1.0
+The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.
 
-## v1.0_BASE 12-10-2019 Firmware (STABLE RELEASE)
-### [Download Here](https://rs97.bitgala.xyz/Pocketgo%202/firmware/PocketGo2_v1.0_2019-12-10.img.7z?fbclid=IwAR0bzORewif-3adARxu6vN2ay5CyzfetgyM9qAqhwIs-Z3b7JBeNWAx4qS0)
+## Factory Default (STABLE RELEASE)
+### [Download Here]
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
