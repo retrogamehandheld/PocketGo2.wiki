@@ -16,7 +16,7 @@ There is no OPK firmware update at this time.
 The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.
 
 ## Factory Default (STABLE RELEASE)
-### [Download Here] (https://drive.google.com/open?id=1V0XxP1MUasGW9okpreDFoRUpyAgDcVw-)
+### [Donload Here](https://drive.google.com/open?id=1V0XxP1MUasGW9okpreDFoRUpyAgDcVw-)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
