@@ -26,9 +26,6 @@ The latest flash-firmware release (installed to the left SD card) is the factory
 2. Flash using Balena Etcher
 3. Then finally extend the ext4 partition with diskgenius and your be good to go (some other partitions tools have had issues extending these partitions).
 
-### See Changelogs below:
-[Open 1.0 Changelog](https://rs97.bitgala.xyz/Pocketgo%202/firmware/changelog%20v1.0.txt)
-
 ## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
 * apps= aplications copy to /media/data/apps
 * emulators= tested emulators copy to  /media/data/apps
