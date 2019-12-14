@@ -22,10 +22,4 @@ The latest flash-firmware release (installed to the left SD card) is the factory
 1. Remove the card from the left sd card slot (save it as a backup)
 2. Make sure you completely wipe your new SD card including all the partitions 
 2. Flash using Balena Etcher (16 GB minimum card required)
-3. Then finally extend the ext4 partition with diskgenius and your be good to go (some other partitions tools have had issues extending these partitions).
-
-## Reference Key for [Bitgala](https://rs97.bitgala.xyz/RG-350/localpack/) repository
-* apps= aplications copy to /media/data/apps
-* emulators= tested emulators copy to  /media/data/apps
-* games= games that require no additional data copy to /media/data/apps
-* ports= ports that require additional data in folders copy to /media/data/apps
+3. Then finally, if using a 32 GB SD card, extend the ext4 partition with diskgenius and your be good to go (some other partitions tools have had issues extending these partitions).
