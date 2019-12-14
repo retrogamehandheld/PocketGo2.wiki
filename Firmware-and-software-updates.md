@@ -1,5 +1,3 @@
-# Note: This is a placeholder based on the RG-350 update process, and needs to be verified still. Links have been removed. 
-
 There are two methods for installing custom firmware, the flash method and the OPK method. Either is easily workable given that the firmware SD card (left slot) is accessible without opening the device. 
 
 There is no OPK firmware update at this time. 
@@ -13,10 +11,10 @@ There is no OPK firmware update at this time.
 3. Use the "Start" button to select "Ok" as needed to proceed with the update.
 4. System will reboot. After this point the updater OPK can be deleted. 
 
-The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.
+The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.  All ROMs and BIOS have been removed to comply with international trade regulations (translation: please don't sue us). 
 
 ## Factory Default (STABLE RELEASE)
-### [Donload Here](https://drive.google.com/open?id=1V0XxP1MUasGW9okpreDFoRUpyAgDcVw-)
+### [Download Here](https://drive.google.com/open?id=18189b4ZPfoQyj-hNc2VJibllrSXyL9lL)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
