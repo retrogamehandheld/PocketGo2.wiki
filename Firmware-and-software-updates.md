@@ -14,7 +14,7 @@ There is no OPK firmware update at this time.
 The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.  All ROMs and BIOS have been removed to comply with international trade regulations (translation: please don't sue us). 
 
 ## Factory Default (STABLE RELEASE)
-### [Download Here](https://drive.google.com/open?id=1uJfi2htvGDnv3v9qbXBvmiSfU_bxeCo5)
+### [Download Here](https://rs97.bitgala.xyz/Pocketgo%202/firmware/miyoo_clean_image_12_15_2019-2.7z)
 
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
