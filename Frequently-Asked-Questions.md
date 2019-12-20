@@ -1,3 +1,6 @@
+**What the heck is the name of this thing??**<br>
+It goes by many hames, because a single ODM manufacturer is building it, and branding it for several clients.  RetroMimi/Bittboy brand their version as the PocketGo, while in China it's branded as the Miyoo Max, while other companies brand it as the PlayGO. As far as we're aware, the branding is the only difference between the devices. 
+
 **Where can I find (software)?**<br>
 Start here: https://github.com/retrogamehandheld/OpenDingux
 
