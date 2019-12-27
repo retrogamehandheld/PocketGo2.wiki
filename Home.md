@@ -17,11 +17,13 @@
 
 # **Hotkeys**
 
+## Note: these have been found to have been configured within the system, but for some reason they are not functional at this time, and Force Joystick Mode in particiular makes the system start scrolling uncontrollably. <br>
+
 |Function|Shortcut|
 |----|----|
-|Force joystick mode (Joystick mode not functional) | power + B|
-|Brightness adjustment (Not working) | power + Right / Left|
-|Change hardware scaling (Not working) | power + A|
+|Force joystick mode | power + B|
+|Brightness adjustment| power + Right / Left|
+|Change hardware scaling | power + A|
 |Take screenshot | power + Y|
 |Force return to menu | power + Select|
 |Reset | power + Start + select|
