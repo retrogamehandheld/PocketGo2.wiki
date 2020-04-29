@@ -1,15 +1,5 @@
-There are two methods for installing custom firmware, the flash method and the OPK method. Either is easily workable given that the firmware SD card (left slot) is accessible without opening the device. 
+The latest version of the device (the one missing the Menu button) uses the [same firmware as the RG-350](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates). As such the info below only applies to older device revisions and will not be updated further. 
 
-There is no OPK firmware update at this time. 
-
-## OPK Update (None)
-[Download Here]
-
-# Installation
-1. Copy the OPK to the "apps" directory in the root of your SD card. If the folder does not exist, create it.
-2. After inserting the card into your device and starting, an "OS Update" Icon will appear on youe Applications Tab. Open it.
-3. Use the "Start" button to select "Ok" as needed to proceed with the update.
-4. System will reboot. After this point the updater OPK can be deleted. 
 
 The latest flash-firmware release (installed to the left SD card) is the factory default. A copy will be provided here in case anyone needs to replace their boot SD card.  All ROMs and BIOS have been removed to comply with international trade regulations (translation: please don't sue us). 
 
